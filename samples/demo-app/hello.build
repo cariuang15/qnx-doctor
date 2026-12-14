@@ -1,0 +1,5 @@
+[virtual=aarch64le,raw] boot = startup-aarch64
+[+keeplinked]
+libc.so
+hello_qnx = hello_qnx
+[+script] ./hello_qnx &
